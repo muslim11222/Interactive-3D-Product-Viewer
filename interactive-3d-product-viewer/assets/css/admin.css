@@ -1,0 +1,55 @@
+.i3dpv-dashboard-stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.i3dpv-dashboard-stats .stat-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+}
+
+.i3dpv-dashboard-stats .stat-box h3 {
+    margin: 0 0 10px 0;
+    font-size: 2em;
+    color: #007cba;
+}
+
+.i3dpv-upload-area {
+    border: 2px dashed #ddd;
+    border-radius: 4px;
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.i3dpv-upload-area.dragover {
+    border-color: #007cba;
+    background-color: #f0f8ff;
+}
+
+.i3dpv-upload-area p {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+}
+
+#i3dpv-file-upload {
+    display: none;
+}
+
+#i3dpv-upload-btn {
+    margin-top: 10px;
+}
+
+#i3dpv-upload-progress {
+    margin-bottom: 20px;
+}
+
+#i3dpv-models-list table {
+    margin-top: 20px;
+}
